@@ -232,6 +232,9 @@ export default function Page() {
             <a className="hover:text-white" href="#sponsors">
               Partner
             </a>
+            <a className="font-medium text-amber-200 hover:text-amber-100" href="/quiz">
+              Daily Quiz
+            </a>
           </nav>
 
           <Button className="rounded-2xl" asChild>
@@ -549,6 +552,9 @@ export default function Page() {
               <div className="text-sm font-semibold text-white">Organised by</div>
               <div className="mt-2 text-base text-slate-200">ECS EDGE • Hiyaa Heart Foundation</div>
               <div className="mt-1 text-sm text-slate-300">Kolkata, India</div>
+              <a className="mt-4 inline-block text-sm text-amber-200 underline hover:text-amber-100" href="/quiz">
+                Take today&apos;s ECS quiz →
+              </a>
             </div>
 
             <div>
